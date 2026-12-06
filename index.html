@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartik Funde Vlogs (@Bhavki_Vlogs) | Official Website</title>
+  <meta name="description" content="Official website of Kartik Funde Vlogs (@Bhavki_Vlogs) — Travel Vlogs, Daily Life, Konkan Culture, Challenges & Adventures." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <img src="assets/avatar.jpg" alt="Kartik Funde Vlogs" class="brand-avatar" />
+        <div class="brand-text">
+          <span class="brand-name">Kartik Funde</span>
+          <span class="brand-handle">@Bhavki_Vlogs</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#vlogs" class="nav-link">Vlogs</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark or light theme" title="Toggle Theme">
+          <span class="theme-icon">☀️</span>
+        </button>
+        <a href="https://youtube.com/@bhavki_vlogs?si=sJ83xxblYXBSKNe8" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Subscribe
+        </a>
+        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-banner-wrap">
+      <img src="assets/banner.jpg" alt="Kartik Funde Vlogs Banner" class="hero-banner" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-profile-card">
+        <div class="avatar-ring">
+          <img src="assets/avatar.jpg" alt="Kartik Funde" class="hero-avatar" />
+        </div>
+        <div class="hero-info">
+          <div class="badge-row">
+            <span class="pill pill-accent">🎥 Content Creator &amp; Vlogger</span>
+            <span class="pill">📍 Konkan, Maharashtra</span>
+          </div>
+          <h1>Kartik Funde Vlogs</h1>
+          <p class="hero-tagline">
+            Welcome to the <strong>Bhavki Family</strong>! Sharing real-life moments, Konkan village culture, travel adventures, and fun experiments.
+          </p>
+          <div class="hero-cta">
+            <a href="#vlogs" class="btn btn-primary">▶ Watch Latest Vlogs</a>
+            <a href="#contact" class="btn btn-secondary">📩 Business &amp; Collabs</a>
+            <a href="https://youtube.com/@bhavki_vlogs?si=sJ83xxblYXBSKNe8" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              YouTube Channel ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Highlights -->
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <span class="highlight-icon">🌍</span>
+          <h3>Travel Vlogs</h3>
+          <p>Exploring scenic routes, hill stations, and hidden gems across Maharashtra.</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-icon">🎬</span>
+          <h3>Daily Life</h3>
+          <p>Authentic everyday moments, family celebrations, and village life.</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-icon">🚩</span>
+          <h3>Konkan Culture</h3>
+          <p>Ganpati Visarjan, Dahi Handi, festivals, and traditional festivities.</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-icon">🚀</span>
+          <h3>Challenges &amp; DIY</h3>
+          <p>Creative experiments, restoration projects, and high-energy fun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vlogs Section -->
+  <section id="vlogs" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Watch Now</span>
+          <h2>Latest Vlogs &amp; Videos</h2>
+        </div>
+        <div class="vlog-controls">
+          <input type="search" id="vlogSearch" class="search-input" placeholder="Search vlogs..." aria-label="Search vlogs" />
+          <div class="filter-pills" id="filterPills">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="festival">Festivals &amp; Konkan</button>
+            <button class="filter-btn" data-filter="daily">Daily Vlogs</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="vlogs-grid" id="vlogsGrid">
+        <!-- Populated by script.js -->
+      </div>
+
+      <div class="center-cta">
+        <a href="https://youtube.com/@bhavki_vlogs?si=sJ83xxblYXBSKNe8" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          View All Videos on YouTube ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section section-alt">
+    <div class="container about-grid">
+      <div class="about-media">
+        <div class="about-photo-frame">
+          <img src="assets/avatar.jpg" alt="Kartik Funde Portrait" class="about-photo" />
+          <div class="about-caption">
+            <strong>Kartik Funde</strong>
+            <span>Creator @Bhavki_Vlogs</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="section-kicker">About Me</span>
+        <h2>Real Moments. Pure Energy. Bhavki Family.</h2>
+        <p>
+          Main hoon <strong>Kartik Funde</strong>, aur is channel par main apni life ke best moments aapke saath share karta hoon. Har video mein milega entertainment, energy aur real vlog experience!
+        </p>
+        <p>
+          From vibrant Konkan festivals like Ganpati Visarjan and Dahi Handi to travel adventures and hands-on DIY projects, every video is crafted to bring a smile to the Bhavki family.
+        </p>
+
+        <div class="about-details">
+          <div class="detail-item">
+            <span class="detail-label">YouTube Handle</span>
+            <span class="detail-value">@Bhavki_Vlogs</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Languages</span>
+            <span class="detail-value">Marathi &amp; Hindi</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Business Email</span>
+            <a href="mailto:kartikfundevlog29@gmail.com" class="detail-value link">kartikfundevlog29@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Snapshots</span>
+          <h2>Channel Photo Gallery</h2>
+        </div>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-kicker">Get In Touch</span>
+        <h2>Business &amp; Collaborations</h2>
+        <p>
+          Want to collaborate, sponsor a vlog, or just say hello? Reach out directly via email or send a message using the form.
+        </p>
+
+        <div class="email-box">
+          <div>
+            <span class="email-label">Official Email</span>
+            <a href="mailto:kartikfundevlog29@gmail.com" id="displayEmail" class="email-address">kartikfundevlog29@gmail.com</a>
+          </div>
+          <button id="copyEmailBtn" class="btn btn-sm btn-secondary" type="button">Copy Email</button>
+        </div>
+
+        <div class="social-links">
+          <a href="https://youtube.com/@bhavki_vlogs?si=sJ83xxblYXBSKNe8" target="_blank" rel="noopener noreferrer" class="social-chip">
+            ▶ YouTube (@Bhavki_Vlogs)
+          </a>
+        </div>
+      </div>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required />
+        </div>
+        <div class="form-group">
+          <label for="senderEmail">Your Email</label>
+          <input type="email" id="senderEmail" name="senderEmail" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Inquiry Type</label>
+          <select id="subject" name="subject">
+            <option value="Brand Collaboration">Brand Collaboration</option>
+            <option value="Sponsorship">Sponsorship</option>
+            <option value="Fan Message">Fan Message / Feedback</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </div>
+        <div id="formStatus" class="form-status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/avatar.jpg" alt="Kartik Funde Vlogs" class="brand-avatar" />
+        <div>
+          <strong>Kartik Funde Vlogs</strong>
+          <p>@Bhavki_Vlogs • Bhavki Family</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#vlogs">Vlogs</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Kartik Funde Vlogs. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Video Modal -->
+  <div id="videoModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modalTitle">Vlog Title</h3>
+        <button id="closeModal" class="icon-btn" aria-label="Close video">✕</button>
+      </div>
+      <div class="modal-video-wrap">
+        <iframe id="modalIframe" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="modal-footer">
+        <a id="modalYoutubeLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Open in YouTube ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightboxModal" class="modal" aria-hidden="true" role="dialog">
+    <div class="modal-backdrop" id="lightboxBackdrop"></div>
+    <div class="modal-dialog lightbox-dialog">
+      <button id="closeLightbox" class="icon-btn lightbox-close" aria-label="Close image">✕</button>
+      <img id="lightboxImg" src="" alt="Gallery preview" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
