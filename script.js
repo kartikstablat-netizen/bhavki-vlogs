@@ -1,4 +1,4 @@
-const CHANNEL_EMAIL = "kartikfundevlog29@gmail.com";
+const CHANNEL_EMAIL = "kartikfunde29@gmail.com";
 
 const VLOGS = [
   {
